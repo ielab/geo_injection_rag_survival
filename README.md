@@ -29,7 +29,7 @@ Happy to share that our paper has been accepted by ECIR 2027!
 This repository contains the code, attack data and pre-computed runs for the paper, together
 with the supporting material that does not fit within the paper's page limit: pipeline design
 rationale, full hyperparameters, sampling details, additional result tables, statistical
-significance testing and the complete prompt templates [SUPPLEMENTARY.md](SUPPLEMENTARY.md).
+significance testing and the complete prompt templates [SUPPLEMENTARY.md](Supplementary.md).
 
 That supporting material is organised as the lettered sections below. Each one names the
 section of the main text it supports. The sections are laid out in order on this page; to
