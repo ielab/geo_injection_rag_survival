@@ -21,6 +21,26 @@
 </div>
 
 ---
+### News:
+Happy to share that our paper has been accepted by ECIR 2027!
+
+---
+### Outline
+This repository contains the code, attack data and pre-computed runs for the paper, together
+with the supporting material that does not fit within the paper's page limit: pipeline design
+rationale, full hyperparameters, sampling details, additional result tables, statistical
+significance testing and the complete prompt templates [SUPPLEMENTARY.md](SUPPLEMENTARY.md).
+
+That supporting material is organised as the lettered sections below. Each one names the
+section of the main text it supports. The sections are laid out in order on this page; to
+jump to one, use your browser's find (Ctrl+F / Cmd+F) for its heading, e.g. "Section G".
+
+**Notation.** Sr@10 = retrieval survival (attacked document reaches the reranker's
+top-10); Eρ@5 = reranking exposure (attacked document reaches the generator's
+top-5 input); Sg@3 = generation success (attacked product title appears in the
+generator's top-3 recommendation). FC = frozen context; E2E = end-to-end.
+
+---
 
 ## Table of Contents
 
